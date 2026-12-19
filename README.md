@@ -40,7 +40,7 @@ npm run preview
 ## Validation rules
 - Loan amount: greater than ₹0 and at most ₹10 crore.
 - Annual interest rate: 0% to 100%.
-- Tenure: greater than 0 and at most 30 years.
+- Tenure: greater than 0 and at most 30 years, with a whole number of monthly instalments.
 - Invalid values prevent the result from being calculated.
 
 ## Assumptions and limitations
